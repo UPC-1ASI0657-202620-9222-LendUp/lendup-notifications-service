@@ -7,10 +7,7 @@ TestResults/
 *.suo
 .vs/
 .idea/
-.vscode/
 *.log
-.env
-.env.*
 !.env.example
 .secrets/
 firebase-service-account*.json
@@ -18,3 +15,5 @@ service-account*.json
 *-firebase-adminsdk-*.json
 google-application-credentials*.json
 appsettings.*.local.json
+config.bat
+node_modules
